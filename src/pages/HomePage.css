@@ -1,0 +1,177 @@
+.home-header {
+  text-align: center;
+  padding: 48px 0 40px;
+}
+
+.home-title {
+  font-size: 2.8rem;
+  letter-spacing: -1.5px;
+  margin-bottom: 12px;
+}
+
+.title-accent {
+  font-size: 2.4rem;
+}
+
+.home-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 56px;
+}
+
+.team-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px 28px;
+  text-align: center;
+  transition: all 0.25s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--card-color);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--card-color);
+  box-shadow: 0 8px 32px var(--card-glow);
+}
+
+.team-card:hover::before {
+  opacity: 1;
+}
+
+.card-emoji {
+  font-size: 3.5rem;
+  margin-bottom: 16px;
+}
+
+.card-name {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+
+.card-discipline {
+  color: var(--card-color);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.card-cta {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.team-card:hover .card-cta {
+  color: var(--card-color);
+}
+
+.arrow {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.team-card:hover .arrow {
+  transform: translateX(4px);
+}
+
+/* Race overview */
+.race-overview {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px;
+}
+
+.race-overview h2 {
+  text-align: center;
+  margin-bottom: 28px;
+  font-size: 1.4rem;
+}
+
+.overview-items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.overview-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--bg);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.overview-icon {
+  font-size: 2rem;
+}
+
+.overview-detail {
+  display: flex;
+  flex-direction: column;
+}
+
+.overview-detail strong {
+  color: var(--item-color);
+  font-size: 0.95rem;
+}
+
+.overview-detail span {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.overview-connector {
+  color: var(--text-muted);
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2rem;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .overview-items {
+    flex-direction: column;
+  }
+
+  .overview-connector {
+    transform: rotate(90deg);
+  }
+
+  .race-overview {
+    padding: 24px 18px;
+  }
+}

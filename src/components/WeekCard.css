@@ -1,0 +1,160 @@
+.week-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.week-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 28px 16px;
+}
+
+.week-num {
+  font-size: 1.1rem;
+  margin-bottom: 2px;
+}
+
+.week-theme {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.week-progress-mini {
+  background: var(--bg);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+/* Day rows */
+.day-list {
+  padding: 0 12px 12px;
+}
+
+.day-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.15s;
+  text-align: left;
+  font-family: inherit;
+}
+
+.day-row:hover {
+  background: var(--bg-card-hover);
+}
+
+.day-row.done {
+  opacity: 0.55;
+}
+
+.day-row.done .day-session {
+  text-decoration: line-through;
+}
+
+/* Checkbox */
+.day-check {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+
+.day-row.done .day-check {
+  background: var(--member-color);
+  border-color: var(--member-color);
+}
+
+.check-mark {
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.check-empty {
+  display: block;
+}
+
+.day-name {
+  font-weight: 700;
+  width: 36px;
+  flex-shrink: 0;
+  color: var(--text-bright);
+}
+
+.day-session {
+  flex: 1;
+}
+
+.day-type {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.type-icon {
+  font-size: 1rem;
+}
+
+/* Session type color hints */
+.day-row.type-speed .day-type { color: var(--gold); }
+.day-row.type-race .day-type { color: var(--runner); }
+.day-row.type-strength .day-type { color: #e67e22; }
+
+/* Tip */
+.week-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px 28px 20px;
+  border-top: 1px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.tip-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .week-card-header {
+    padding: 18px 18px 12px;
+  }
+
+  .day-row {
+    padding: 12px 10px;
+    gap: 10px;
+    font-size: 0.83rem;
+  }
+
+  .day-type .type-label {
+    display: none;
+  }
+
+  .week-tip {
+    padding: 14px 18px 16px;
+  }
+}
